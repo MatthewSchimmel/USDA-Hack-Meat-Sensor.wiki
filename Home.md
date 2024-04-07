@@ -5,6 +5,7 @@ Welcome to the USDA-Hack-Meat-Sensor wiki!
 ## Notes:
 
 ## Prompt: USDA Agricultural Marketing Service Data Challenge
+The United States Department of Agriculture is seeking to develop and implement their own standardized meat grading system to increase honesty and reliability of meat grading.
 
 This challenge focuses on improving the **accuracy and consistency** of beef grading through technology. Participants will work with a dataset comprising **3,500 ribeye images** and expert-grade quality assessments. The goal is to develop **image classification models** with **less than 1% error rate** and minimal standard deviation from the mean. 
 By participating, you'll contribute to enhancing the integrity of beef grading and potentially impact grading practices across various commodities.
